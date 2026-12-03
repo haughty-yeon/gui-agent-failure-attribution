@@ -69,3 +69,30 @@ If only three repositories can be studied first, start with **UI-TARS**, **GUI-D
 ## Collaboration
 
 This repository is intended for shared research planning, implementation, experiment tracking, and discussion. Contributions are welcome through issues, discussions, and pull requests.
+
+
+## ACL 2027 submission goal
+
+We aim to submit this study to the 65th Annual Meeting of the Association for Computational Linguistics (ACL 2027). ACL publishes research on how computers process language, including work on semantics, dialogue, translation, multilingual NLP, language models, agents, and grounding language in other modalities. The 2027 special theme concerns homogenization and knowledge collapse in large language models. Our target is the regular research track on multimodal grounding. [Call for papers](https://2027.aclweb.org/calls/main/)
+
+### Location and schedule
+
+ACL 2027 takes place at the Kyoto International Conference Center in Kyoto, Japan. Long and short papers go through ACL Rolling Review (ARR). After receiving reviews and a meta-review, authors commit the reviewed paper to ACL for a publication decision. [Venue](https://2027.aclweb.org/venue/) · [Submission process](https://2027.aclweb.org/calls/main/)
+
+| Milestone | Official schedule as of December 4, 2026 |
+| --- | --- |
+| Latest ARR submission for ACL 2027 | January 4, 2027 at 23:59 Anywhere on Earth (January 5 at 20:59 in Seoul) |
+| Commitment to ACL, acceptance notification, final manuscript | Dates to be announced |
+| Tutorials | August 17, 2027 |
+| Workshops | August 18–19, 2027 |
+| Main conference | August 20–22, 2027 |
+
+[Official conference calendar](https://2027.aclweb.org/)
+
+### Research fit and acceptance prospects
+
+**Strong topical fit.** The calendar example is a language-grounding problem. An agent must map “add an appointment” to the operation “create an event,” then identify the control that implements it. Testing how a change in wording affects that mapping connects the project to ACL's work on multimodal grounding, language-model agents, and model analysis. A useful contribution would be a diagnostic that predicts which kind of help will recover a failed action on a new screen. [ACL research areas](https://2027.aclweb.org/calls/main/)
+
+**Submission readiness is early.** The current plan describes a 20–50-task pilot. The main scientific risk is that a successful retry has several possible explanations. For example, rewriting the instruction as “tap Create event” can also reveal the exact button label. The strongest test would replay the same failure with an unchanged retry, an intent clarification that avoids the button label, and a clearer view of both controls. Keep the target and starting state fixed. Compare paired recovery rates across agents and apps, report uncertainty, and have independent annotators flag ambiguous cases. Compare what this diagnosis adds to the perturbation and failure-taxonomy studies in the reading list.
+
+**Selectivity.** ACL 2026 reported 2,296 main-conference acceptances (18.9%) and 2,163 Findings acceptances (17.8%) against 12,148 unique ARR submissions in its calculation. Those rates describe the prior cohort. Estimating this project's individual odds would require empirical results and a manuscript. At the proposal stage, a January main-conference submission is ambitious. A pilot demonstrating reproducible differences between the two kinds of help would give the team a basis for deciding whether to submit. ACL 2027 also automatically considers eligible papers that miss main-conference selection for Findings. [ACL 2026 chairs' report, p. vii](https://aclanthology.org/2026.acl-long.0.pdf#page=7) · [ACL 2027 call](https://2027.aclweb.org/calls/main/)
